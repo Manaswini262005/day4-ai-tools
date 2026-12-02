@@ -142,3 +142,29 @@ AI assistance was used for learning, code explanations, and development support.
 
 Completed as a beginner-level Python practice project.
 
+
+
+
+
+# \## Progress Update – Day 4
+
+
+
+Successfully completed the Python To-Do List application using Cursor AI.
+
+
+
+\- Implemented adding, viewing, and completing tasks.
+
+\- Tested invalid inputs and menu options.
+
+\- Used Git to create three meaningful commits.
+
+\- Uploaded the project to GitHub.
+
+\- Documented AI usage and included project screenshots.
+
+
+
+\*\*Next Step:\*\* Improve the application by adding file-based storage so tasks remain saved after closing the program.
+
